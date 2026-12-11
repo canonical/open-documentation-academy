@@ -133,76 +133,49 @@ Make sure to label the issue correctly following the guidelines specified in the
 
 We use one or more of the following issue labels both for consistency and to indicate what might be expected from a task.
 
-#### [cla](https://github.com/canonical/open-documentation-academy/labels/cla)
+```{note}
+The handbook does not cover every available issue label. 
+For a complete list, see the 
+[CODA repository's labels](https://github.com/canonical/open-documentation-academy/labels)
+```
 
-Identifies tasks that require a contributor to have signed a [CLA](https://github.com/canonical/open-documentation-academy#contributor-licence-agreement).
+#### [Diátaxis](https://github.com/canonical/open-documentation-academy/labels/di%C3%A1taxis)
 
-#### [code](https://github.com/canonical/open-documentation-academy/labels/code)
+Apply this label when a document needs to be revised to better conform to one of the four [Diátaxis](https://diataxis.fr/) types. 
 
-Used for tasks that may require some programming knowledge, or a programmatic solution.
+For example, an exisiting tutorial that contains extensive conceptual explanations may need to be split into a tutorial and a separate explanation. 
 
-#### [diátaxis](https://github.com/canonical/open-documentation-academy/labels/di%C3%A1taxis)
+```{note}
+Issues with a Diátaxis label may require a document
+to be split, edited, or rewritten.
+```
 
-Revise a document to better conform to a [Diátaxis](https://diataxis.fr/) type:
+#### [Code](https://github.com/canonical/open-documentation-academy/labels/code)
 
-- Tutorial
-- How-to
-- Reference
-- Explanation
+Apply this label when completing an issue requires programming knowledge or a programmatic solution. 
 
-This may require a document to be split, edited, or sometimes re-written.
+For example, a task involving the development of a documentation extension or the automation of documentation checks. 
 
-#### [edit](https://github.com/canonical/open-documentation-academy/labels/edit)
+#### [Design](https://github.com/canonical/open-documentation-academy/issues?q=state%3Aopen%20label%3Adesign)
 
-Edit pre-existing documentation for consistency, accuracy, style and application.
+Apply this label when an issue requires design skils, such as creating diagrams, improving layouts or developing visual assets.
 
-#### [explanation](https://github.com/canonical/open-documentation-academy/labels/explanation)
+#### [Size](https://github.com/canonical/open-documentation-academy/issues?q=state%3Aopen+label%3A%22size+1%22+OR++label%3A%22size+2%22+OR+label%3A%22size+3%22+OR+label%3A%22size+5%22+OR++label%3A%22size+8%22)
 
-Create or revise a document to better reflect an understanding-oriented [explanation](https://diataxis.fr/explanation/).
+When assigning a size label, consider the following factors: 
 
-#### [good first issue](https://github.com/canonical/open-documentation-academy/labels/good%20first%20issue)
+- The scope of the changes required.
+- The technical knowledge required to complete this task. 
+- The amount of research involved.
+- The complexity of implementing and reviewing the changes.
 
-An ideal task to start with. Marking issues with this label is a widely adopted [GitHub convention](https://github.com/topics/good-first-issue).
+Consider the task from a contributors perspective rather than relying solely on your familiarity with the project. 
 
-#### [help wanted](https://github.com/canonical/open-documentation-academy/labels/help%20wanted)
-
-Another [GitHub convention](https://github.com/topics/help-wanted) to indicate that a project welcomes community help with an issue.
-
-#### [how-to](https://github.com/canonical/open-documentation-academy/labels/how-to)
-
-Create or revise a document to better reflect a [how-to guide](https://diataxis.fr/how-to-guides/) to achieve a specific goal.
-
-#### [new](https://github.com/canonical/open-documentation-academy/labels/new)
-
-Adding new or missing documentation for a specific tool, feature, or function.
-
-#### [oda-admin](https://github.com/canonical/open-documentation-academy/labels/oda-admin)
-
-Tasks relating to the admin of the Open Documentation Academy (ODA) project.
-
-#### [reference](https://github.com/canonical/open-documentation-academy/labels/reference)
-
-Create or revise a document to better reflect a technical description to use as [reference](https://diataxis.fr/reference/) material.
-
-#### [review](https://github.com/canonical/open-documentation-academy/labels/review)
-
-Review pre-existing documentation for quality, accuracy and consistency. This work may require small updates to the original documentation and/or the creation of sub-tasks to address any detected and substantial shortcomings.
-
-#### [size 1](https://github.com/canonical/open-documentation-academy/labels/size%201) [size 2](https://github.com/canonical/open-documentation-academy/labels/size%202) [size 3](https://github.com/canonical/open-documentation-academy/labels/size%203) [size 5](https://github.com/canonical/open-documentation-academy/labels/size%205) [size 8](https://github.com/canonical/open-documentation-academy/labels/size%208)
-
-This is our estimation of effort and complexity. Size values range from 1 to 8, representing least effort to most effort respectively. These numbers follow the [Fibonacci sequence](https://en.wikipedia.org/wiki/Fibonacci_sequence) of 1, 2, 3, 5, 8, with size 8 likely to be a significant undertaking.
-
-#### [ta wanted](https://github.com/canonical/open-documentation-academy/labels/ta%20wanted)
-
-The technical author (TA) team at Canonical wants to help projects without access to documentation experts. This label is used for such projects to mark tasks any technical author can help with.
-
-#### [tutorial](https://github.com/canonical/open-documentation-academy/labels/tutorial)
-
-Develop, write, edit or update a [tutorial](https://diataxis.fr/tutorials/). Tutorials are often the hardest kinds of documentation to write or update because they primarily require good teaching skills and perception, before you even start writing.
-
-#### [update](https://github.com/canonical/open-documentation-academy/labels/update)
-
-Update potentially outdated instructions, commands, or version numbers. These tasks might include release notes, version numbers, new command line arguments and features, and even complete overhauls when a major release occurs.
+```{note}
+Size labels use values from the [Fibonacci Sequence](https://en.wikipedia.org/wiki/Fibonacci_sequence): 
+1, 2, 3, 5 and 8. A size 1 issue is relatively straight forward,
+ whereas a size 8 issue is likely to be of significant undertaking.
+```
 
 ## Mentoring
 
